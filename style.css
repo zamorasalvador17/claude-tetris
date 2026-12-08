@@ -217,3 +217,48 @@ kbd {
 #theme-toggle:hover {
   border-color: var(--accent);
 }
+
+/* ---- Menu de pausa ---- */
+.pause-box > p {
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: 4px;
+  color: var(--accent);
+}
+
+.pause-box button {
+  min-width: 160px;
+  background: var(--accent);
+  color: var(--btn-fg);
+  border: none;
+  border-radius: 6px;
+  padding: 9px 20px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.pause-box button:hover,
+.pause-box button:focus-visible {
+  filter: brightness(1.15);
+}
+
+.pause-controls {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  font-size: 12px;
+  text-align: left;
+  color: var(--accent);
+}
+
+.pause-controls.hidden {
+  display: none;
+}
+
+.pause-level {
+  font-size: 13px;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
